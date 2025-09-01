@@ -1,0 +1,15 @@
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\bin\Debug\net8.0\tablaDeMultiplicar.exe
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\bin\Debug\net8.0\tablaDeMultiplicar.deps.json
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\bin\Debug\net8.0\tablaDeMultiplicar.runtimeconfig.json
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\bin\Debug\net8.0\tablaDeMultiplicar.dll
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\bin\Debug\net8.0\tablaDeMultiplicar.pdb
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\obj\Debug\net8.0\tablaDeMultiplicar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\obj\Debug\net8.0\tablaDeMultiplicar.AssemblyInfoInputs.cache
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\obj\Debug\net8.0\tablaDeMultiplicar.AssemblyInfo.cs
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\obj\Debug\net8.0\tablaDeMultiplicar.csproj.CoreCompileInputs.cache
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\obj\Debug\net8.0\tablaDeMultiplicar.sourcelink.json
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\obj\Debug\net8.0\tablaDeMultiplicar.dll
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\obj\Debug\net8.0\refint\tablaDeMultiplicar.dll
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\obj\Debug\net8.0\tablaDeMultiplicar.pdb
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\obj\Debug\net8.0\tablaDeMultiplicar.genruntimeconfig.cache
+C:\Users\anton\OneDrive\Desktop\ProgramacionG6\Sesión3\TablaDeMultiplicar\obj\Debug\net8.0\ref\tablaDeMultiplicar.dll
